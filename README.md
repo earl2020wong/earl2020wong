@@ -1,3 +1,16 @@
+Earl Wong PhD, Image Processing | MA, Mathematics | MS, Signal Processing — University of California, Davis
+
+Over 20+ years of industry experience in image/video processing and computer vision, including approximately 10 years in an industrial research laboratory.
+
+## Current Research Interests
+
+- Visual representation geometry
+- Representation invariance and discrimination
+- Multimodal large language models
+- Visual grounding and hallucination
+- Model robustness and appropriate rejection
+- Evaluation under realistic visual domain shifts
+
 # Computational Imaging & Machine Learning Portfolio
 **Earl Wong**  
 Computational Imaging | Machine Learning Systems | Real-Time Vision
